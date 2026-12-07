@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <linearGradient id="g-bolt" x1="5" y1="2" x2="19" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <path d="M13.2 2.75L5.2 13.25H11.6L10.4 21.25L18.8 10.5H12.4L13.2 2.75Z" fill="url(#g-bolt)" fill-opacity="0.18" stroke="url(#g-bolt)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

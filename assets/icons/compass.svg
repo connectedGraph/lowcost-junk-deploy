@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <linearGradient id="g-compass" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <circle cx="12" cy="12" r="9.25" fill="url(#g-compass)" fill-opacity="0.12" stroke="url(#g-compass)" stroke-width="1.6"/>
+  <path d="M15.8 8.2L13.5 13.5L8.2 15.8L10.5 10.5L15.8 8.2Z" fill="url(#g-compass)" fill-opacity="0.28" stroke="url(#g-compass)" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="12" cy="12" r="1.1" fill="#38bdf8"/>
+</svg>

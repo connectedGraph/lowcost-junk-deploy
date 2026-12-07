@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="26" viewBox="0 0 196 26" role="img" aria-label="Target EasyPanel Kangle">
+  <defs>
+    <linearGradient id="b-pn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="195" height="25" rx="12.5" fill="#111114" stroke="url(#b-pn)" stroke-width="1"/>
+  <circle cx="15" cy="13" r="3" fill="#fbbf24"/>
+  <text x="25" y="16.5" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500">Target</text>
+  <text x="66" y="16.5" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">EasyPanel/Kangle</text>
+</svg>

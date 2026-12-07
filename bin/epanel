@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Standalone launcher for the bundled easypanel_cli package."""
+
+from __future__ import annotations
+
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+
+from easypanel_cli.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

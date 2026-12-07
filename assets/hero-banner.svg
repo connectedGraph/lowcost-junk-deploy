@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="252" viewBox="0 0 920 252" role="img" aria-label="lowcost-junk-deploy hero banner">
+  <defs>
+    <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#111115"/>
+    </linearGradient>
+    <linearGradient id="h-border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#1f1f23"/>
+    </linearGradient>
+    <radialGradient id="h-spot" cx="0.24" cy="0.1" r="0.65">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="50%" stop-color="#fafafa" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="h-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#a1a1aa" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="920" height="252" rx="16" fill="url(#h-bg)"/>
+  <rect width="920" height="252" rx="16" fill="url(#h-dots)"/>
+  <rect width="920" height="252" rx="16" fill="url(#h-spot)"/>
+  <rect x="0.75" y="0.75" width="918.5" height="250.5" rx="15.25" fill="none" stroke="url(#h-border)" stroke-width="1.2"/>
+
+  <!-- Top eyebrow -->
+  <circle cx="46" cy="40" r="3.5" fill="#34d399"/>
+  <text x="58" y="44" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.9">AGENT SKILL  /  SELF-CONTAINED CLI</text>
+
+  <!-- Main Title -->
+  <text x="42" y="96" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">lowcost-junk-deploy</text>
+
+  <!-- Subtitle (2 crisp lines, generous distance from terminal) -->
+  <text x="42" y="132" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14.5" font-weight="600">
+    低成本破烂部署 <tspan fill="#71717a" font-weight="400">—</tspan> <tspan fill="#a1a1aa" font-weight="400">把免费 / 廉价 EasyPanel 共享主机</tspan>
+  </text>
+  <text x="42" y="156" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14.5">
+    变成可交付 PHP + MySQL + HTTPS 的无 SSH 运维工具链
+  </text>
+
+  <!-- Bottom subtle zinc pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    <rect x="42" y="186" width="114" height="30" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+    <circle cx="56" cy="201" r="2.8" fill="#34d399"/>
+    <text x="66" y="205" fill="#e4e4e7">bin/epanel</text>
+
+    <rect x="166" y="186" width="136" height="30" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+    <circle cx="180" cy="201" r="2.8" fill="#38bdf8"/>
+    <text x="190" y="205" fill="#e4e4e7">site-sync.py</text>
+
+    <rect x="312" y="186" width="122" height="30" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+    <circle cx="326" cy="201" r="2.8" fill="#fbbf24"/>
+    <text x="336" y="205" fill="#e4e4e7">DNS-01 SSL</text>
+
+    <rect x="444" y="186" width="126" height="30" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+    <circle cx="458" cy="201" r="2.8" fill="#a78bfa"/>
+    <text x="468" y="205" fill="#e4e4e7">Pure Stdlib</text>
+  </g>
+
+  <!-- Right Terminal Card -->
+  <rect x="596" y="26" width="286" height="200" rx="12" fill="#0c0c0f" stroke="url(#h-border)" stroke-width="1.1"/>
+  <path d="M 596 54 H 882" stroke="#1f1f24" stroke-width="1"/>
+  <circle cx="614" cy="40" r="3.5" fill="#3f3f46"/>
+  <circle cx="627" cy="40" r="3.5" fill="#3f3f46"/>
+  <circle cx="640" cy="40" r="3.5" fill="#3f3f46"/>
+  <text x="866" y="44" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">no-ssh · stdlib</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">
+    <text x="614" y="76" fill="#38bdf8">$ <tspan fill="#e4e4e7">bin/epanel status</tspan></text>
+    <text x="614" y="97" fill="#71717a">ssl    <tspan fill="#34d399">valid · account-level</tspan></text>
+    <text x="614" y="116" fill="#71717a">php    <tspan fill="#d4d4d8">php82 · 3 domains</tspan></text>
+
+    <text x="614" y="148" fill="#38bdf8">$ <tspan fill="#e4e4e7">bin/site-sync.py ./dist /www</tspan></text>
+    <text x="614" y="169" fill="#a1a1aa">+ index.php   <tspan fill="#71717a">4.2K</tspan></text>
+    <text x="614" y="188" fill="#a1a1aa">+ api.php     <tspan fill="#71717a">8.6K</tspan></text>
+    <text x="614" y="210" fill="#fbbf24">==&gt; +2  =14  -0  failed 0</text>
+  </g>
+</svg>

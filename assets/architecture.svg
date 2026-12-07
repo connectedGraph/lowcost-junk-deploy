@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="352" viewBox="0 0 920 352" role="img" aria-label="Capabilities and protocol topology">
+  <defs>
+    <linearGradient id="a-border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#1f1f23"/>
+    </linearGradient>
+    <marker id="a-tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#71717a"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="352" rx="16" fill="#09090b" stroke="url(#a-border)" stroke-width="1.2"/>
+
+  <!-- Left Card: Suitable -->
+  <rect x="24" y="22" width="426" height="174" rx="12" fill="#111114" stroke="#27272a" stroke-width="1"/>
+  <rect x="44" y="22" width="120" height="2" rx="1" fill="#34d399"/>
+  <circle cx="44" cy="46" r="3.5" fill="#34d399"/>
+  <text x="56" y="50" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700">能扛的活</text>
+  <text x="122" y="50" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">CAN RUN</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="12.8">
+    <path d="M 40 78 l 3.5 3.5 l 7 -7.5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="81" fill="#e4e4e7" font-weight="500">官网 / 落地页 / 博客</text>
+    <text x="234" y="81" fill="#71717a" font-size="12">Typecho · WordPress · 静态站</text>
+
+    <path d="M 40 108 l 3.5 3.5 l 7 -7.5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="111" fill="#e4e4e7" font-weight="500">低频 CRUD / 内部工具</text>
+    <text x="234" y="111" fill="#71717a" font-size="12">几十 QPS 内 · 表单收集</text>
+
+    <path d="M 40 138 l 3.5 3.5 l 7 -7.5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="141" fill="#e4e4e7" font-weight="500">完整 PHP + MySQL API</text>
+    <text x="234" y="141" fill="#71717a" font-size="12">PDO / SQLite / JSON 接口</text>
+
+    <path d="M 40 168 l 3.5 3.5 l 7 -7.5" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="171" fill="#e4e4e7" font-weight="500">极低预算 · 可整包搬走</text>
+    <text x="234" y="171" fill="#71717a" font-size="12">站点 + SQL + DNS 三件套</text>
+  </g>
+
+  <!-- Right Card: Hard Boundaries -->
+  <rect x="470" y="22" width="426" height="174" rx="12" fill="#111114" stroke="#27272a" stroke-width="1"/>
+  <rect x="490" y="22" width="120" height="2" rx="1" fill="#fb7185"/>
+  <circle cx="490" cy="46" r="3.5" fill="#fb7185"/>
+  <text x="502" y="50" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700">硬性边界</text>
+  <text x="568" y="50" fill="#71717a" font-family="ui-monospace, monospace" font-size="11">DO NOT USE</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="12.8">
+    <path d="M 486 73 l 7.5 7.5 m 0 -7.5 l -7.5 7.5" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="506" y="81" fill="#e4e4e7" font-weight="500">常驻进程 / Worker / WS</text>
+    <text x="688" y="81" fill="#71717a" font-size="12">无 Daemon · 无长连接</text>
+
+    <path d="M 486 103 l 7.5 7.5 m 0 -7.5 l -7.5 7.5" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="506" y="111" fill="#e4e4e7" font-weight="500">exec / CLI / Redis / MQ</text>
+    <text x="688" y="111" fill="#71717a" font-size="12">PHP exec 禁用 · 无系统包</text>
+
+    <path d="M 486 133 l 7.5 7.5 m 0 -7.5 l -7.5 7.5" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="506" y="141" fill="#e4e4e7" font-weight="500">高并发 / 视频下载大文件</text>
+    <text x="688" y="141" fill="#71717a" font-size="12">2Mbps 带宽 · 30G 月流量</text>
+
+    <path d="M 486 163 l 7.5 7.5 m 0 -7.5 l -7.5 7.5" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="506" y="171" fill="#e4e4e7" font-weight="500">SSH 调试 / 云上在线构建</text>
+    <text x="688" y="171" fill="#71717a" font-size="12">无 SSH · 本地构建后再传</text>
+  </g>
+
+  <!-- Bottom Protocol Topology -->
+  <rect x="24" y="214" width="320" height="116" rx="12" fill="#111114" stroke="#27272a" stroke-width="1"/>
+  <text x="42" y="238" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13" font-weight="700">本地仓库工具链</text>
+  <text x="148" y="238" fill="#71717a" font-family="ui-monospace, monospace" font-size="10.5">ZERO SYMLINKS</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" fill="#d4d4d8">
+    <text x="42" y="264">bin/epanel            <tspan fill="#71717a">CLI / shell</tspan></text>
+    <text x="42" y="286">bin/site-sync.py      <tspan fill="#71717a">FTP mirror</tspan></text>
+    <text x="42" y="308">bin/renew-and-deploy  <tspan fill="#71717a">DNS-01 SSL</tspan></text>
+  </g>
+
+  <!-- Smooth curved protocol links -->
+  <path d="M 344 252 C 378 252, 372 238, 404 238 H 516 C 548 238, 542 252, 570 252" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4" marker-end="url(#a-tip)"/>
+  <rect x="404" y="226" width="112" height="22" rx="11" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <circle cx="417" cy="237" r="2.5" fill="#38bdf8"/>
+  <text x="466" y="241" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, monospace" font-size="10.8">HTTPS :4412</text>
+
+  <path d="M 344 272 H 570" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.4" marker-end="url(#a-tip)"/>
+  <rect x="404" y="261" width="112" height="22" rx="11" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <circle cx="417" cy="272" r="2.5" fill="#34d399"/>
+  <text x="466" y="276" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, monospace" font-size="10.8">FTP :21</text>
+
+  <path d="M 344 292 C 378 292, 372 306, 404 306 H 516 C 548 306, 542 292, 570 292" fill="none" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#a-tip)"/>
+  <rect x="404" y="295" width="112" height="22" rx="11" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <circle cx="417" cy="306" r="2.5" fill="#fbbf24"/>
+  <text x="466" y="310" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, monospace" font-size="10.8">MySQL :3306</text>
+
+  <!-- Shared Host Box -->
+  <rect x="576" y="214" width="320" height="116" rx="12" fill="#111114" stroke="#27272a" stroke-width="1"/>
+  <text x="594" y="238" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13" font-weight="700">EasyPanel 共享主机</text>
+  <text x="726" y="238" fill="#71717a" font-family="ui-monospace, monospace" font-size="10.5">KANGLE VHOST</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="11.8" fill="#a1a1aa">
+    <text x="594" y="264">面板路由 <tspan font-family="ui-monospace, monospace" fill="#e4e4e7">?c=ssl|domain|phpset</tspan></text>
+    <text x="594" y="286">Pure-FTPd 传输 · 账号级 SSL 覆盖</text>
+    <text x="594" y="308">独立面板账号 · 一账号一 MySQL 库</text>
+  </g>
+</svg>

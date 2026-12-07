@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <linearGradient id="g-cube" x1="3.5" y1="3" x2="20.5" y2="21" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 2.75L19.75 7.25V16.75L12 21.25L4.25 16.75V7.25L12 2.75Z" fill="url(#g-cube)" fill-opacity="0.13" stroke="url(#g-cube)" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M4.25 7.25L12 11.75L19.75 7.25" stroke="url(#g-cube)" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M12 11.75V21.25" stroke="url(#g-cube)" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

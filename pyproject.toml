@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easypanel-cli"
+version = "0.2.0"
+description = "CLI for Kangle EasyPanel shared hosting (vhost panel)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "connectedGraph" }]
+keywords = ["easypanel", "kangle", "shared-hosting", "cli", "ssl"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+mysql = ["pymysql>=1.0"]
+
+[project.scripts]
+epanel = "easypanel_cli.cli:main"
+
+[tool.setuptools]
+packages = ["easypanel_cli"]
