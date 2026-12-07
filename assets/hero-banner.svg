@@ -32,10 +32,10 @@
 
   <!-- Subtitle (2 crisp lines, generous distance from terminal) -->
   <text x="42" y="132" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14.5" font-weight="600">
-    低成本破烂部署 <tspan fill="#71717a" font-weight="400">—</tspan> <tspan fill="#a1a1aa" font-weight="400">把免费 / 廉价 EasyPanel 共享主机</tspan>
+    低成本破烂部署 <tspan fill="#71717a" font-weight="400">—</tspan> <tspan fill="#a1a1aa" font-weight="400">白嫖 / 几块钱的 EasyPanel 共享主机</tspan>
   </text>
   <text x="42" y="156" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14.5">
-    变成可交付 PHP + MySQL + HTTPS 的无 SSH 运维工具链
+    没有 SSH、禁用 exec()，照样一套工具端上桌
   </text>
 
   <!-- Bottom subtle zinc pills -->
