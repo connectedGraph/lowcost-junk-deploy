@@ -43,6 +43,7 @@ description: >
 | crzhong pid=498 | https://cloud.crzhong.cn/cart?action=configureproduct&pid=498 |
 | crzhong pid=507 | https://cloud.crzhong.cn/cart?action=configureproduct&pid=507 |
 | crzhong pid=508 | https://cloud.crzhong.cn/cart?action=configureproduct&pid=508 |
+| 嘿华 免费专区（fid=13&gid=24） | https://cloud.mhjz1.cn/cart?fid=13&gid=24 |
 
 更多渠道和实测记录维护在 [`references/links.md`](references/links.md)。
 活动会下架、涨价、改配置，**下单前先打开核实**，别照抄历史笔记里的价格。

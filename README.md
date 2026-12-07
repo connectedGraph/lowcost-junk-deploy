@@ -145,11 +145,12 @@ epanel:/wwwroot/site> restart
 
 以 **crzhong（铬中智擎）香港 EasyPanel 共享主机** 为基准实测环境，更多渠道入口及实时注意事项见 [references/links.md](references/links.md)。
 
-| 入口 | 直链 | 基准实测参考（下单以页面为准） |
+| 渠道 / 入口 | 直链 | 参考规格（价格与库存以页面为准） |
 | --- | --- | --- |
-| `pid=498` | https://cloud.crzhong.cn/cart?action=configureproduct&pid=498 | 月流量 `30G` · 带宽 `2Mbps` · 域名 `5` 个 |
-| `pid=507` | https://cloud.crzhong.cn/cart?action=configureproduct&pid=507 | MySQL `~50M` · `PHP 5.3–8.3` 可切 |
-| `pid=508` | https://cloud.crzhong.cn/cart?action=configureproduct&pid=508 | 无 SSH · 香港节点免备案 |
+| crzhong `pid=498` | https://cloud.crzhong.cn/cart?action=configureproduct&pid=498 | 基准实测：月流量 `30G` · `2Mbps` · `5` 域名 · MySQL `~50M` · PHP `5.3–8.3` |
+| crzhong `pid=507` | https://cloud.crzhong.cn/cart?action=configureproduct&pid=507 | 活动配置直链（香港 EasyPanel 共享主机） |
+| crzhong `pid=508` | https://cloud.crzhong.cn/cart?action=configureproduct&pid=508 | 活动配置直链（香港 EasyPanel 共享主机） |
+| 嘿华 免费专区 | https://cloud.mhjz1.cn/cart?fid=13&gid=24 | 美国/香港 EasyPanel 免费版（`0.2 GB` 盘 · `50 MB` 库 · `15M/20M` 共享带宽） |
 
 给客户交差前，把下面几件事确认掉能省掉九成扯皮：
 
